@@ -5,7 +5,7 @@ Online resources:
 Tutorials
 [Machine Learning course at Coursera](coursera.org/learn/machine-learning) by Andrew Ng. Very nice course for machine learning.
 
-[Blog posts by Adam Geitgey](https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471), his code examples are amazing ([GitHub link](https://github.com/aymericdamien/TensorFlow-Examples))
+[Blog posts by Adam Geitgey](https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471), his code examples (tensorflow + jupyter) are amazing ([GitHub link](https://github.com/aymericdamien/TensorFlow-Examples))
 
 
 Code
