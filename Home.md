@@ -1,4 +1,4 @@
-Welcome to the AI_Drug wiki!
+This is my journey to explore AI for drug discovery.
 
 Online resources:
 
