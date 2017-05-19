@@ -19,4 +19,5 @@ This is my journey to explore AI for drug discovery.
 
 ## Generative models
 [GAN code ](https://github.com/Newmu/dcgan_code)
+
 [Open AI generative model post](https://blog.openai.com/generative-models/#contributions)
