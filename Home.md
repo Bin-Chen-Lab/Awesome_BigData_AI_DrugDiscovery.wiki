@@ -24,3 +24,5 @@ This is my journey to explore AI for drug discovery.
 [GAN code ](https://github.com/Newmu/dcgan_code)
 
 [Open AI generative model post](https://blog.openai.com/generative-models/#contributions)
+
+[introduction-generative-adversarial-networks-code-tensorflow with github code](http://blog.aylien.com/introduction-generative-adversarial-networks-code-tensorflow/)
