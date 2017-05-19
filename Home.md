@@ -8,6 +8,7 @@ Tutorials
 [Blog posts by Adam Geitgey](https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471), his code examples (tensorflow + jupyter) are amazing ([GitHub link](https://github.com/aymericdamien/TensorFlow-Examples))
 
 [Track papers on Arxiv](http://www.arxiv-sanity.com/)
+
 [nice post from a stanford graduate Andrej Karpathy](http://karpathy.github.io/)
 
 Code
