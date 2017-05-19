@@ -10,11 +10,14 @@ This is my journey to explore AI for drug discovery.
 [Track papers on Arxiv](http://www.arxiv-sanity.com/)
 
 [nice post from a stanford graduate Andrej Karpathy](http://karpathy.github.io/)
+
 [learn important features from deep learning models](https://arxiv.org/abs/1605.01713)
 
 ## Code
 [Keras Documentation](https://keras.io/)
+
 [deep learning for sequence data DragoNN](http://kundajelab.github.io/dragonn/)
+
 [deep learning for chemical data: deepchem](http://deepchem.io/)
 
 ## Generative models
