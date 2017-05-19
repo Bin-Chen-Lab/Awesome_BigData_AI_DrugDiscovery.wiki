@@ -1,8 +1,8 @@
 This is my journey to explore AI for drug discovery.
 
-Online resources:
+# Online resources:
 
-Tutorials
+## Tutorials
 [Machine Learning course at Coursera](coursera.org/learn/machine-learning) by Andrew Ng. Very nice course for machine learning.
 
 [Blog posts by Adam Geitgey](https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471), his code examples (tensorflow + jupyter) are amazing ([GitHub link](https://github.com/aymericdamien/TensorFlow-Examples))
@@ -10,5 +10,13 @@ Tutorials
 [Track papers on Arxiv](http://www.arxiv-sanity.com/)
 
 [nice post from a stanford graduate Andrej Karpathy](http://karpathy.github.io/)
+[learn important features from deep learning models](https://arxiv.org/abs/1605.01713)
 
-Code
+## Code
+[Keras Documentation](https://keras.io/)
+[deep learning for sequence data DragoNN](http://kundajelab.github.io/dragonn/)
+[deep learning for chemical data: deepchem](http://deepchem.io/)
+
+## Generative models
+[GAN code ](https://github.com/Newmu/dcgan_code)
+[Open AI generative model post](https://blog.openai.com/generative-models/#contributions)
