@@ -19,6 +19,8 @@ This is my journey to explore AI for drug discovery.
 
 [stanford deep learning in genomics and biomedicine](https://canvas.stanford.edu/courses/51037/files/folder/LectureMaterial)
 
+[google Udacity deep learning course](https://classroom.udacity.com/courses/ud730)
+
 ## Code
 [Keras Documentation](https://keras.io/)
 
