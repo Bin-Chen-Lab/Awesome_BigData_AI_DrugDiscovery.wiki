@@ -14,7 +14,10 @@ This is my journey to explore AI for drug discovery.
 [learn important features from deep learning models](https://arxiv.org/abs/1605.01713)
 
 [Berkeley CS294-112 Deep Reinforcement Learning Sp17](https://www.youtube.com/playlist?list=PLkFD6_40KJIwTmSbCv9OVJB3YaO4sFwkX)
+
 [Deep Learning 2016: The Year in Review](http://www.deeplearningweekly.com/blog/deep-learning-2016-the-year-in-review)
+
+[stanford deep learning in genomics and biomedicine](https://canvas.stanford.edu/courses/51037/files/folder/LectureMaterial)
 
 ## Code
 [Keras Documentation](https://keras.io/)
