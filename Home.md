@@ -34,3 +34,7 @@ This is my journey to explore AI for drug discovery.
 [Open AI generative model post](https://blog.openai.com/generative-models/#contributions)
 
 [introduction-generative-adversarial-networks-code-tensorflow with github code](http://blog.aylien.com/introduction-generative-adversarial-networks-code-tensorflow/)
+
+#install tensorflow
+https://www.tensorflow.org/install/install_mac#ValidateYourInstallation
+
