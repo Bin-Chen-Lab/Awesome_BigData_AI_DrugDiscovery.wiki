@@ -28,6 +28,8 @@ This is my journey to explore AI for drug discovery.
 
 [deep learning for chemical data: deepchem](http://deepchem.io/)
 
+[mofan python (chinese)](https://morvanzhou.github.io)
+
 ## Generative models
 [GAN code ](https://github.com/Newmu/dcgan_code)
 
