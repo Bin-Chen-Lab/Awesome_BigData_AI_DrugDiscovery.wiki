@@ -30,6 +30,8 @@ This is my journey to explore AI for drug discovery.
 
 [mofan python (chinese)](https://morvanzhou.github.io)
 
+add image and text in one model ([here](http://cbonnett.github.io/Insight.html))
+
 ## Generative models
 [GAN code ](https://github.com/Newmu/dcgan_code)
 
