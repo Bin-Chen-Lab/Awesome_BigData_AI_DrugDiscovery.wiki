@@ -42,3 +42,5 @@ add image and text in one model ([here](http://cbonnett.github.io/Insight.html))
 #install tensorflow
 https://www.tensorflow.org/install/install_mac#ValidateYourInstallation
 
+[tips and tricks training GAN](https://github.com/soumith/ganhacks)
+
