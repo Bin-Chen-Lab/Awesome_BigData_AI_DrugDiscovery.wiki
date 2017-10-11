@@ -10,5 +10,5 @@
 (**) [Robert M. Plenge](https://www.plengegen.com/robert-plenge/), Celgene VP, Harvard faculty. Focus on genetics-based drug discovery
 
 (***) [In the Pipeline](http://blogs.sciencemag.org/pipeline/).  
-A must-read blog for anyone interesting drug discovery.
+A must-read blog for anyone interesting in drug discovery.
 
