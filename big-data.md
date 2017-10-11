@@ -2,6 +2,10 @@ refer to [Leveraging big data to transform target selection and drug discovery.]
 
 # Basic
 ## Single cells
+(***) Liver cancer single cells ([Landscape of Infiltrating T Cells in Liver Cancer Revealed by Single-Cell Sequencing](http://www.cell.com/cell/fulltext/S0092-8674(17)30596-2)).  
+5,063 single T cells isolated from peripheral blood, tumor, and adjacent normal tissues from six hepatocellular carcinoma patients.  
+
+
 
 # Applications
 ## Target discovery
