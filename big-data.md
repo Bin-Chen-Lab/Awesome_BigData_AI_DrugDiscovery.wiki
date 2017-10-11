@@ -12,6 +12,9 @@ profiled 90 drugs (in triplicate) in six cell lines using two different proteomi
 (*) [Orthotopic patient-derived xenografts of paediatric solid tumours](https://www.nature.com/nature/journal/v549/n7670/full/nature23647.html).  
 sensitivity data of 150 drugs across >20 pediatric cell lines
 
+(*) [NCI ALMANAC](https://dtp.cancer.gov/ncialmanac/initializePage.do)
+5,000 pairs of FDA-approved drugs that were tested against the NCI-60
+
 # Applications
 ## Target discovery
 ## Drug discovery
