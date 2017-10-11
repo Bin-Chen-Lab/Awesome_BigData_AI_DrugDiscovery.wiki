@@ -47,6 +47,9 @@ If you have trouble debugging GAN, read this.
 (***) [CycleGAN: Software that can generate photos from paintings, turn horses into zebras, perform style transfer, and more.](https://github.com/junyanz/CycleGAN). 
 Very inspiring application of GAN in domain knowledge translation.
 
+(***) [Deep learning with cats](https://github.com/AlexiaJM/Deep-learning-with-cats).  
+Using different GAN methods to generate cats.
+
 
 # Applications
 (*) install tensorflow
