@@ -33,7 +33,7 @@ Only provide a Chinese version, but a nice intro with code available in github.
 
 (*) add image and text in one model ([here](http://cbonnett.github.io/Insight.html))
 
-# Topics
+# Hot topics
 ## Generative models
 (*) [GAN code ](https://github.com/Newmu/dcgan_code)
 
@@ -44,7 +44,7 @@ Only provide a Chinese version, but a nice intro with code available in github.
 (**)[tips and tricks training GAN](https://github.com/soumith/ganhacks).  
 If you have trouble debugging GAN, read this.
 
-## Implement
+# Applications
 (*) install tensorflow
 https://www.tensorflow.org/install/install_mac#ValidateYourInstallation
 
