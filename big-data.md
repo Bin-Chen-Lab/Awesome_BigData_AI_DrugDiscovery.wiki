@@ -5,7 +5,9 @@ refer to [Leveraging big data to transform target selection and drug discovery.]
 (***) Liver cancer single cells ([Landscape of Infiltrating T Cells in Liver Cancer Revealed by Single-Cell Sequencing](http://www.cell.com/cell/fulltext/S0092-8674(17)30596-2)).  
 5,063 single T cells isolated from peripheral blood, tumor, and adjacent normal tissues from six hepatocellular carcinoma patients.  
 
-
+## OMICS
+(***) [A Library of Phosphoproteomic and Chromatin Signatures for Characterizing Cellular Responses to Drug Perturbations](https://www.biorxiv.org/content/early/2017/09/07/185918).  
+profiled 90 drugs (in triplicate) in six cell lines using two different proteomic assays
 
 # Applications
 ## Target discovery
