@@ -1,4 +1,9 @@
-This is my journey to explore AI for drug discovery.
+Collection of resources:
+[[Big Data | big_data]]
+[[AI | AI]]
+[[Drug Discovery | Drug Discovery]]
+
+
 
 # Online resources:
 
