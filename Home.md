@@ -1,6 +1,6 @@
 Collection of resources:
 
-[[Big Data | big_data]]
+[[Big Data | big data]]
 
 [[AI | AI]]
 
