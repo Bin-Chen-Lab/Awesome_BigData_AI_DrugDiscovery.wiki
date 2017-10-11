@@ -9,6 +9,9 @@ refer to [Leveraging big data to transform target selection and drug discovery.]
 (***) [A Library of Phosphoproteomic and Chromatin Signatures for Characterizing Cellular Responses to Drug Perturbations](https://www.biorxiv.org/content/early/2017/09/07/185918).  
 profiled 90 drugs (in triplicate) in six cell lines using two different proteomic assays
 
+(*) [Orthotopic patient-derived xenografts of paediatric solid tumours](https://www.nature.com/nature/journal/v549/n7670/full/nature23647.html).  
+sensitivity data of 150 drugs across >20 pediatric cell lines
+
 # Applications
 ## Target discovery
 ## Drug discovery
