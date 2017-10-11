@@ -1,3 +1,3 @@
-# Outstanding discovery
+# Outstanding discoveries
 
 # Successfully Stories
