@@ -41,9 +41,10 @@ Only provide a Chinese version, but a nice intro with code available in github.
 
 (*) [introduction-generative-adversarial-networks-code-tensorflow with github code](http://blog.aylien.com/introduction-generative-adversarial-networks-code-tensorflow/)
 
-(*) install tensorflow
-https://www.tensorflow.org/install/install_mac#ValidateYourInstallation
-
 (**)[tips and tricks training GAN](https://github.com/soumith/ganhacks).  
 If you have trouble debugging GAN, read this.
+
+## Implement
+(*) install tensorflow
+https://www.tensorflow.org/install/install_mac#ValidateYourInstallation
 
