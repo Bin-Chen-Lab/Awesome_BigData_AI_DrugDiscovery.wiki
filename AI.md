@@ -1,17 +1,19 @@
-# Online resources:
 
-## Tutorials
-[Machine Learning course at Coursera](coursera.org/learn/machine-learning) by Andrew Ng. Very nice course for machine learning.
+# Tutorials
+(***) [Machine Learning course at Coursera](coursera.org/learn/machine-learning) by Andrew Ng.  
+A required course for any people who are interested in machine learning.
 
-[Blog posts by Adam Geitgey](https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471), his code examples (tensorflow + jupyter) are amazing ([GitHub link](https://github.com/aymericdamien/TensorFlow-Examples))
+(***) [Blog posts by Adam Geitgey](https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471), his code examples (tensorflow + jupyter) are amazing ([GitHub link](https://github.com/aymericdamien/TensorFlow-Examples)).  
+Step by step introduction to machine learning using tensorflow.
 
-[Track papers on Arxiv](http://www.arxiv-sanity.com/)
+(*) [Track papers on Arxiv](http://www.arxiv-sanity.com/)
 
-[nice post from a stanford graduate Andrej Karpathy](http://karpathy.github.io/)
+(**) [nice blog posts from a stanford graduate Andrej Karpathy](http://karpathy.github.io/).  
+Easy to understand for engineers.
 
-[learn important features from deep learning models](https://arxiv.org/abs/1605.01713)
+(*) [learn important features from deep learning models](https://arxiv.org/abs/1605.01713)
 
-[Berkeley CS294-112 Deep Reinforcement Learning Sp17](https://www.youtube.com/playlist?list=PLkFD6_40KJIwTmSbCv9OVJB3YaO4sFwkX)
+(**) [Berkeley CS294-112 Deep Reinforcement Learning Sp17](https://www.youtube.com/playlist?list=PLkFD6_40KJIwTmSbCv9OVJB3YaO4sFwkX)
 
 [Deep Learning 2016: The Year in Review](http://www.deeplearningweekly.com/blog/deep-learning-2016-the-year-in-review)
 
