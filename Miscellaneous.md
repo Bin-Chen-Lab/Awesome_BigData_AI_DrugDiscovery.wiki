@@ -22,4 +22,6 @@ free python library for processing chemical structures
 (**) [ChemmineR: Cheminformatics Toolkit for R](http://www.bioconductor.org/packages/devel/bioc/vignettes/ChemmineR/inst/doc/ChemmineR.html)
 
 # Online tools
+(***) [Enrichr](http://amp.pharm.mssm.edu/Enrichr/).  
+Very useful and powerful tool for gene set enrichment analysis.
 
