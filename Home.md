@@ -1,6 +1,8 @@
 Collection of resources:
 [[Big Data | big_data]]
+
 [[AI | AI]]
+
 [[Drug Discovery | Drug Discovery]]
 
 
