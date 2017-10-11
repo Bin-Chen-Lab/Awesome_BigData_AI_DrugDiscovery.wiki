@@ -7,6 +7,7 @@ A great collection of RNA-SEQ analysis methods/applications.
 
 # R/bioconductor packages
 (*) [Easy Way to Mix Multiple Graphs on The Same Page](http://www.sthda.com/english/articles/24-ggpubr-publication-ready-plots/81-ggplot2-easy-way-to-mix-multiple-graphs-on-the-same-page/).  
+(**) [ggplot cheatsheet](http://zevross.com/blog/2014/08/04/beautiful-plotting-in-r-a-ggplot2-cheatsheet-3/)
 
 # Cheminformatics
 (**) [rdkit](http://www.rdkit.org/docs/index.html)
