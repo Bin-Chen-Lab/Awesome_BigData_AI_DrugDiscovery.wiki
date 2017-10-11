@@ -9,38 +9,41 @@ Step by step introduction to machine learning using tensorflow.
 (*) [Track papers on Arxiv](http://www.arxiv-sanity.com/)
 
 (**) [nice blog posts from a stanford graduate Andrej Karpathy](http://karpathy.github.io/).  
-Easy to understand for engineers.
+A few excellent posts to introduce deep learning from a software engineer perspective.
 
 (*) [learn important features from deep learning models](https://arxiv.org/abs/1605.01713)
 
 (**) [Berkeley CS294-112 Deep Reinforcement Learning Sp17](https://www.youtube.com/playlist?list=PLkFD6_40KJIwTmSbCv9OVJB3YaO4sFwkX)
 
-[Deep Learning 2016: The Year in Review](http://www.deeplearningweekly.com/blog/deep-learning-2016-the-year-in-review)
+(*) [Deep Learning 2016: The Year in Review](http://www.deeplearningweekly.com/blog/deep-learning-2016-the-year-in-review)
 
-[stanford deep learning in genomics and biomedicine](https://canvas.stanford.edu/courses/51037/files/folder/LectureMaterial)
+(*) [stanford deep learning in genomics and biomedicine](https://canvas.stanford.edu/courses/51037/files/folder/LectureMaterial)
 
-[google Udacity deep learning course](https://classroom.udacity.com/courses/ud730)
+(*) [google Udacity deep learning course](https://classroom.udacity.com/courses/ud730)
 
-## Code
-[Keras Documentation](https://keras.io/)
+# Code
+(*) [Keras Documentation](https://keras.io/)
 
-[deep learning for sequence data DragoNN](http://kundajelab.github.io/dragonn/)
+(*) [deep learning for sequence data DragoNN](http://kundajelab.github.io/dragonn/)
 
-[deep learning for chemical data: deepchem](http://deepchem.io/)
+(*) [deep learning for chemical data: deepchem](http://deepchem.io/)
 
-[mofan python (chinese)](https://morvanzhou.github.io)
+(*) [mofan python (chinese)](https://morvanzhou.github.io).  
+Only provide a Chinese version, but a nice intro with code available in github.
 
-add image and text in one model ([here](http://cbonnett.github.io/Insight.html))
+(*) add image and text in one model ([here](http://cbonnett.github.io/Insight.html))
 
+# Topics
 ## Generative models
-[GAN code ](https://github.com/Newmu/dcgan_code)
+(*) [GAN code ](https://github.com/Newmu/dcgan_code)
 
-[Open AI generative model post](https://blog.openai.com/generative-models/#contributions)
+(*) [Open AI generative model post](https://blog.openai.com/generative-models/#contributions)
 
-[introduction-generative-adversarial-networks-code-tensorflow with github code](http://blog.aylien.com/introduction-generative-adversarial-networks-code-tensorflow/)
+(*) [introduction-generative-adversarial-networks-code-tensorflow with github code](http://blog.aylien.com/introduction-generative-adversarial-networks-code-tensorflow/)
 
-#install tensorflow
+(*) install tensorflow
 https://www.tensorflow.org/install/install_mac#ValidateYourInstallation
 
-[tips and tricks training GAN](https://github.com/soumith/ganhacks)
+(**)[tips and tricks training GAN](https://github.com/soumith/ganhacks).  
+If you have trouble debugging GAN, read this.
 
