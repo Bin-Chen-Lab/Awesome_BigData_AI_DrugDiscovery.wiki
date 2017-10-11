@@ -6,5 +6,9 @@
 # Business thoughts
 (*) [Escaping Big Pharma’s Pricing With Patent-Free Drugs](https://www.nytimes.com/2017/07/18/opinion/escaping-big-pharmas-pricing-with-patent-free-drugs.html)
 
+# Blogs
+(**) [Robert M. Plenge](https://www.plengegen.com/robert-plenge/), Celgene VP, Harvard faculty. Focus on genetics-based drug discovery
 
+(***) [In the Pipeline](http://blogs.sciencemag.org/pipeline/).  
+A must-read blog for anyone interesting drug discovery.
 
