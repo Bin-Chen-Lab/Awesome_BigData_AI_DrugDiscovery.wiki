@@ -44,6 +44,10 @@ Only provide a Chinese version, but a nice intro with code available in github.
 (**)[tips and tricks training GAN](https://github.com/soumith/ganhacks).  
 If you have trouble debugging GAN, read this.
 
+(***) [CycleGAN: Software that can generate photos from paintings, turn horses into zebras, perform style transfer, and more.](https://github.com/junyanz/CycleGAN).  
+Very inspiring application of GAN in domain knowledge translation.
+
+
 # Applications
 (*) install tensorflow
 https://www.tensorflow.org/install/install_mac#ValidateYourInstallation
