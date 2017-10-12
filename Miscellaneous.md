@@ -29,7 +29,7 @@ Very useful and powerful tool for gene set enrichment analysis.
 very useful for chemical structure enrichment analysis
 
 # Foundation papers
-*these papers I read at least 10 times. All of them are three stars!
+**these papers I read at least 10 times. All of them are three stars!**
 
 ## Field review
 (***) [Hallmarks of Cancer: The Next Generation](http://www.cell.com/abstract/S0092-8674%2811%2900127-9), by Robert A. Weinberg.  
@@ -46,6 +46,9 @@ A very nice summary of the method development in pathway analysis.
 
 (***) [Ewing sarcoma: historical perspectives, current state-of-the-art, and opportunities for targeted therapy in the future.](https://www.ncbi.nlm.nih.gov/pubmed/18525337).  
 A typical review on one cancer therapeutic discovery
+
+(***) [Deep learning](https://www.nature.com/nature/journal/v521/n7553/full/nature14539.html) by Yann LeCun,	Yoshua Bengio & Geoffrey Hinton
+Deep learning review
 
 ## Statistical method development
 (***) [Significance analysis of microarrays applied to the ionizing radiation response](http://www.pnas.org/content/98/9/5116.full), by Robert Tibshirani†.  
