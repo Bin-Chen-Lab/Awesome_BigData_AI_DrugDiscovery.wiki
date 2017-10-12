@@ -61,6 +61,13 @@ The basic of our drug discovery work, and a great demonstration of writing a com
 (***) [Relating protein pharmacology by ligand chemistry](http://www.nature.com/nbt/journal/v25/n2/full/nbt1284.html) by Michael J Keiser and Brian K Shoichet
 The development of SEA, a method to predict drug-target interactions, and another great demonstration of writing a computational paper.
 
+(***) [Characterization of drug-induced transcriptional modules: towards drug repositioning and functional understanding](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3658274/) by Peer Bork
+start with data analysis and end with a few biological experiments.
+
+(***) [Cross-Species Regulatory Network Analysis Identifies a Synergistic Interaction between FOXM1 and CENPF that Drives Prostate Cancer Malignancy](http://www.cell.com/cancer-cell/fulltext/S1535-6108(14)00125-1) by Andrea Califano
+start with data analysis and end with a few biological experiments.
+
+
 ## Computational analysis (without validation)
 (***) [Drug-target network](https://www.nature.com/nbt/journal/v25/n10/full/nbt1338.html) by Barabási.  
 Network analysis of drug-target interactions.
@@ -79,6 +86,14 @@ A typical review on one cancer therapeutic discovery
 ## Shape our future
 (***) [Single-cell transcriptomics uncovers distinct molecular signatures of stem cells in chronic myeloid leukemia](https://www.nature.com/nm/journal/v23/n6/full/nm.4336.html).  
 Application of single cell analysis toward personalized cancer therapy
+
+(***) [Correlating chemical sensitivity and basal gene expression reveals mechanism of action.](https://www.nature.com/nchembio/journal/v12/n2/full/nchembio.1986.html) from Stuart Schreiber
+Usage of pharmacogenomics data to understand drug mechanisms
+
+(***) [A Next Generation Connectivity Map: L1000 Platform And The First 1,000,000 Profiles](https://www.biorxiv.org/content/early/2017/05/10/136168) from Todd R. Golub .  
+LINCS, the dataset we primarily used for drug discovery.
+
+
 
 
 
