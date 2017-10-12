@@ -42,11 +42,19 @@ Fundamental to understand cancer metastasis.
 Fundamental to understand cancer genome.
 
 ## Bioinformatics method development
-(***) [Significance analysis of microarrays applied to the ionizing radiation response] (http://www.pnas.org/content/98/9/5116.full), by Robert Tibshirani†.  
+(***) [Significance analysis of microarrays applied to the ionizing radiation response](http://www.pnas.org/content/98/9/5116.full), by Robert Tibshirani†.  
 Development of SAM, a popular method to perform differential expression analysis using microarray data.  
+
+(***) [limma: Linear Models for Microarray Data](https://link.springer.com/chapter/10.1007/0-387-29362-0_23).  
+Development of LIMMA, another popular method to perform differential expression analysis using microarray data.
 
 (***) [Differential expression analysis for sequence count data](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2010-11-10-r106), by Simon Anders.  
 Development of DEseq, a popular method to perform differential expression analysis using RNA-SEQ data.  
+
+
+(***) [Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles](http://www.pnas.org/content/102/43/15545.long), by Jill P. Mesirov.
+Development of GSEA, the most popular gene set enrichment analysis method and the fundamental to develop our drug discovery method.
+
 
 
 
