@@ -25,3 +25,7 @@ free python library for processing chemical structures
 (***) [Enrichr](http://amp.pharm.mssm.edu/Enrichr/).  
 Very useful and powerful tool for gene set enrichment analysis.
 
+(**) [ChemMine](http://chemmine.ucr.edu/).  
+very useful for chemical structure enrichment analysis
+
+
