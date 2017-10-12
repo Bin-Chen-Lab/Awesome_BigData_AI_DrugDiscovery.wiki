@@ -67,6 +67,9 @@ Development of GSEA, the most popular gene set enrichment analysis method and th
 Development of Combat, a method to correct batch effects.
 
 ## Informatics method development and application
+(***) [The Connectivity Map: using gene-expression signatures to connect small molecules, genes, and disease.] (http://science.sciencemag.org/content/313/5795/1929.long) by Justin Lamb
+The first paper to describe our drug discovery approach.
+
 (***) [Discovery and Preclinical Validation of Drug Indications Using Compendia of Public Gene Expression Data](http://stm.sciencemag.org/content/3/96/96ra77) from Atul's lab.
 The basic of our drug discovery work, and a great demonstration of writing a computational paper (from method development to experimental validation)
 
@@ -94,6 +97,9 @@ phenomenal work using genetics for drug discovery
 
 (***) [The Cancer Cell Line Encyclopedia enables predictive modelling of anticancer drug sensitivity](https://www.nature.com/nature/journal/v483/n7391/full/nature11003.html). 
 phenomenal work using cell line data to discover biomarkers
+
+(***) [A comprehensive time-course–based multicohort analysis of sepsis and sterile inflammation reveals a robust diagnostic gene set](http://stm.sciencemag.org/content/7/287/287ra71.short) by Purvesh Khatri.  
+Phenomenal work using public microarray data to discover biomarkers.
 
 ## Shape our future
 (***) [Single-cell transcriptomics uncovers distinct molecular signatures of stem cells in chronic myeloid leukemia](https://www.nature.com/nm/journal/v23/n6/full/nm.4336.html).  
