@@ -111,6 +111,9 @@ Usage of pharmacogenomics data to understand drug mechanisms
 (***) [A Next Generation Connectivity Map: L1000 Platform And The First 1,000,000 Profiles](https://www.biorxiv.org/content/early/2017/05/10/136168) from Todd R. Golub .  
 LINCS, the dataset we primarily used for drug discovery.
 
+(***) [Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks](https://arxiv.org/pdf/1703.10593.pdf).  
+Using deep learning GAN to realize domain knowledge translation
+
 
 
 
