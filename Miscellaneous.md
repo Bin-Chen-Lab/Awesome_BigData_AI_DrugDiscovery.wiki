@@ -41,7 +41,7 @@ Fundamental to understand cancer metastasis.
 (***) [Cancer genome landscapes](http://science.sciencemag.org/content/339/6127/1546.long), by Bert Vogelstein. 
 Fundamental to understand cancer genome.
 
-## Bioinformatics method development
+## Statistical method development
 (***) [Significance analysis of microarrays applied to the ionizing radiation response](http://www.pnas.org/content/98/9/5116.full), by Robert Tibshirani†.  
 Development of SAM, a popular method to perform differential expression analysis using microarray data.  
 
@@ -51,9 +51,24 @@ Development of LIMMA, another popular method to perform differential expression 
 (***) [Differential expression analysis for sequence count data](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2010-11-10-r106), by Simon Anders.  
 Development of DEseq, a popular method to perform differential expression analysis using RNA-SEQ data.  
 
-
 (***) [Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles](http://www.pnas.org/content/102/43/15545.long), by Jill P. Mesirov.
 Development of GSEA, the most popular gene set enrichment analysis method and the fundamental to develop our drug discovery method.
+
+## bioinformatics method development and application
+(***) [Discovery and Preclinical Validation of Drug Indications Using Compendia of Public Gene Expression Data](http://stm.sciencemag.org/content/3/96/96ra77) from Atul's lab.
+The basic of our drug discovery work, and a great demonstration of writing a computational paper (from method development to experimental validation)
+
+
+
+## bioinformatics field review
+(****) [Ten Years of Pathway Analysis: Current Approaches and Outstanding Challenges](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1002375), by Purvesh Khatri.  
+A very nice summary of the method development in pathway analysis.
+
+## Disease study
+(***) [Ewing sarcoma: historical perspectives, current state-of-the-art, and opportunities for targeted therapy in the future.](https://www.ncbi.nlm.nih.gov/pubmed/18525337).  
+A typical review on one cancer therapeutic discovery
+
+
 
 
 
