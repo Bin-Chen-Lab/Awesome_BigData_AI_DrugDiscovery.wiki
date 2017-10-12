@@ -70,13 +70,23 @@ start with data analysis and end with a few biological experiments.
 (***) [Cross-Species Regulatory Network Analysis Identifies a Synergistic Interaction between FOXM1 and CENPF that Drives Prostate Cancer Malignancy](http://www.cell.com/cancer-cell/fulltext/S1535-6108(14)00125-1) by Andrea Califano
 start with data analysis and end with a few biological experiments.
 
+(***) [Discovery of drug mode of action and drug repositioning from transcriptional responses](http://www.pnas.org/content/107/33/14621.long)
+start with data analysis and end with a few biological experiments.
 
-## Computational analysis (without validation)
+
+## Computational analysis 
 (***) [Drug-target network](https://www.nature.com/nbt/journal/v25/n10/full/nbt1338.html) by Barabási.  
 Network analysis of drug-target interactions.
 
 (***) [Comprehensive molecular portraits of human breast tumours](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3465532/) from TCGA
 A typical genomic analysis paper from TCGA
+
+(***) [Genetics of rheumatoid arthritis contributes to biology and drug discovery.](https://www.nature.com/nature/journal/v506/n7488/full/nature12873.html) by Robert M. Plenge
+phenomenal work using genetics for drug discovery
+
+(***) [The Cancer Cell Line Encyclopedia enables predictive modelling of anticancer drug sensitivity](https://www.nature.com/nature/journal/v483/n7391/full/nature11003.html). 
+phenomenal work using cell line data to discover biomarkers
+
 
 ## bioinformatics field review
 (****) [Ten Years of Pathway Analysis: Current Approaches and Outstanding Challenges](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1002375), by Purvesh Khatri.  
