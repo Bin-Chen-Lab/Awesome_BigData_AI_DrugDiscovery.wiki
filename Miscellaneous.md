@@ -54,19 +54,32 @@ Development of DEseq, a popular method to perform differential expression analys
 (***) [Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles](http://www.pnas.org/content/102/43/15545.long), by Jill P. Mesirov.
 Development of GSEA, the most popular gene set enrichment analysis method and the fundamental to develop our drug discovery method.
 
-## bioinformatics method development and application
+## Computational method development and application
 (***) [Discovery and Preclinical Validation of Drug Indications Using Compendia of Public Gene Expression Data](http://stm.sciencemag.org/content/3/96/96ra77) from Atul's lab.
 The basic of our drug discovery work, and a great demonstration of writing a computational paper (from method development to experimental validation)
 
+(***) [Relating protein pharmacology by ligand chemistry](http://www.nature.com/nbt/journal/v25/n2/full/nbt1284.html) by Michael J Keiser and Brian K Shoichet
+The development of SEA, a method to predict drug-target interactions, and another great demonstration of writing a computational paper.
 
+## Computational analysis (without validation)
+(***) [Drug-target network](https://www.nature.com/nbt/journal/v25/n10/full/nbt1338.html) by Barabási.  
+Network analysis of drug-target interactions.
+
+(***) [Comprehensive molecular portraits of human breast tumours](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3465532/) from TCGA
+A typical genomic analysis paper from TCGA
 
 ## bioinformatics field review
 (****) [Ten Years of Pathway Analysis: Current Approaches and Outstanding Challenges](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1002375), by Purvesh Khatri.  
 A very nice summary of the method development in pathway analysis.
 
-## Disease study
+## Disease focus
 (***) [Ewing sarcoma: historical perspectives, current state-of-the-art, and opportunities for targeted therapy in the future.](https://www.ncbi.nlm.nih.gov/pubmed/18525337).  
 A typical review on one cancer therapeutic discovery
+
+## Shape our future
+(***) [Single-cell transcriptomics uncovers distinct molecular signatures of stem cells in chronic myeloid leukemia](https://www.nature.com/nm/journal/v23/n6/full/nm.4336.html).  
+Application of single cell analysis toward personalized cancer therapy
+
 
 
 
