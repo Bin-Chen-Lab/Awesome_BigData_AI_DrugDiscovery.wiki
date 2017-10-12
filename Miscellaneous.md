@@ -85,6 +85,9 @@ start with data analysis and end with a few biological experiments.
 (***) [Discovery of drug mode of action and drug repositioning from transcriptional responses](http://www.pnas.org/content/107/33/14621.long)
 start with data analysis and end with a few biological experiments.
 
+(***) [Imagenet classification with deep convolutional neural networks](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf).  
+Development of convolutional neural networks (CNN), the popular deep learning method
+
 ## Computational analysis 
 (***) [Drug-target network](https://www.nature.com/nbt/journal/v25/n10/full/nbt1338.html) by Barabási.  
 Network analysis of drug-target interactions.
