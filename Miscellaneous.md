@@ -31,7 +31,7 @@ very useful for chemical structure enrichment analysis
 # Foundation papers
 *these papers I read at least 10 times. All of them are three stars!
 
-## Cancer Background
+## Field review
 (***) [Hallmarks of Cancer: The Next Generation](http://www.cell.com/abstract/S0092-8674%2811%2900127-9), by Robert A. Weinberg.  
 Fundamental to understand cancer. 
 
@@ -40,6 +40,12 @@ Fundamental to understand cancer metastasis.
 
 (***) [Cancer genome landscapes](http://science.sciencemag.org/content/339/6127/1546.long), by Bert Vogelstein. 
 Fundamental to understand cancer genome.
+
+(****) [Ten Years of Pathway Analysis: Current Approaches and Outstanding Challenges](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1002375), by Purvesh Khatri.  
+A very nice summary of the method development in pathway analysis.
+
+(***) [Ewing sarcoma: historical perspectives, current state-of-the-art, and opportunities for targeted therapy in the future.](https://www.ncbi.nlm.nih.gov/pubmed/18525337).  
+A typical review on one cancer therapeutic discovery
 
 ## Statistical method development
 (***) [Significance analysis of microarrays applied to the ionizing radiation response](http://www.pnas.org/content/98/9/5116.full), by Robert Tibshirani†.  
@@ -57,7 +63,7 @@ Development of GSEA, the most popular gene set enrichment analysis method and th
 (***) [Adjusting batch effects in microarray expression data using Empirical Bayes methods](https://academic.oup.com/biostatistics/article/8/1/118/252073/Adjusting-batch-effects-in-microarray-expression).  
 Development of Combat, a method to correct batch effects.
 
-## Computational method development and application
+## Informatics method development and application
 (***) [Discovery and Preclinical Validation of Drug Indications Using Compendia of Public Gene Expression Data](http://stm.sciencemag.org/content/3/96/96ra77) from Atul's lab.
 The basic of our drug discovery work, and a great demonstration of writing a computational paper (from method development to experimental validation)
 
@@ -73,7 +79,6 @@ start with data analysis and end with a few biological experiments.
 (***) [Discovery of drug mode of action and drug repositioning from transcriptional responses](http://www.pnas.org/content/107/33/14621.long)
 start with data analysis and end with a few biological experiments.
 
-
 ## Computational analysis 
 (***) [Drug-target network](https://www.nature.com/nbt/journal/v25/n10/full/nbt1338.html) by Barabási.  
 Network analysis of drug-target interactions.
@@ -86,15 +91,6 @@ phenomenal work using genetics for drug discovery
 
 (***) [The Cancer Cell Line Encyclopedia enables predictive modelling of anticancer drug sensitivity](https://www.nature.com/nature/journal/v483/n7391/full/nature11003.html). 
 phenomenal work using cell line data to discover biomarkers
-
-
-## bioinformatics field review
-(****) [Ten Years of Pathway Analysis: Current Approaches and Outstanding Challenges](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1002375), by Purvesh Khatri.  
-A very nice summary of the method development in pathway analysis.
-
-## Disease focus
-(***) [Ewing sarcoma: historical perspectives, current state-of-the-art, and opportunities for targeted therapy in the future.](https://www.ncbi.nlm.nih.gov/pubmed/18525337).  
-A typical review on one cancer therapeutic discovery
 
 ## Shape our future
 (***) [Single-cell transcriptomics uncovers distinct molecular signatures of stem cells in chronic myeloid leukemia](https://www.nature.com/nm/journal/v23/n6/full/nm.4336.html).  
