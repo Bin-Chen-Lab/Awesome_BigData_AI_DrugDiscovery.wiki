@@ -54,6 +54,9 @@ Development of DEseq, a popular method to perform differential expression analys
 (***) [Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles](http://www.pnas.org/content/102/43/15545.long), by Jill P. Mesirov.
 Development of GSEA, the most popular gene set enrichment analysis method and the fundamental to develop our drug discovery method.
 
+(***) [Adjusting batch effects in microarray expression data using Empirical Bayes methods](https://academic.oup.com/biostatistics/article/8/1/118/252073/Adjusting-batch-effects-in-microarray-expression).  
+Development of Combat, a method to correct batch effects.
+
 ## Computational method development and application
 (***) [Discovery and Preclinical Validation of Drug Indications Using Compendia of Public Gene Expression Data](http://stm.sciencemag.org/content/3/96/96ra77) from Atul's lab.
 The basic of our drug discovery work, and a great demonstration of writing a computational paper (from method development to experimental validation)
