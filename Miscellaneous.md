@@ -28,4 +28,25 @@ Very useful and powerful tool for gene set enrichment analysis.
 (**) [ChemMine](http://chemmine.ucr.edu/).  
 very useful for chemical structure enrichment analysis
 
+# Foundation papers
+*these papers I read at least 10 times. All of them are three stars!
+
+## Cancer Background
+(***) [Hallmarks of Cancer: The Next Generation](http://www.cell.com/abstract/S0092-8674%2811%2900127-9), by Robert A. Weinberg.  
+Fundamental to understand cancer. 
+
+(***) [Tumor Metastasis: Molecular Insights and Evolving Paradigms](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3261217/), by Robert A. Weinberg.  
+Fundamental to understand cancer metastasis.
+
+(***) [Cancer genome landscapes](http://science.sciencemag.org/content/339/6127/1546.long), by Bert Vogelstein. 
+Fundamental to understand cancer genome.
+
+## Bioinformatics method development
+(***) [Significance analysis of microarrays applied to the ionizing radiation response] (http://www.pnas.org/content/98/9/5116.full), by Robert Tibshirani†.  
+Development of SAM, a popular method to perform differential expression analysis using microarray data.  
+
+(***) [Differential expression analysis for sequence count data](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2010-11-10-r106), by Simon Anders.  
+Development of DEseq, a popular method to perform differential expression analysis using RNA-SEQ data.  
+
+
 
