@@ -75,6 +75,9 @@ Discovery of scale-free networks.
 (***) [Pathsim: Meta path-based top-k similarity search in heterogeneous information networks](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.220.2455) by Jiawei Han.  
 A typical machine learning approach to mining heterogeneous networks.
 
+(***) [MuSiC: Identifying mutational significance in cancer genomes](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3409272/), by Li Ding.  
+Development of MuSic, a popuplar method to identify mutations.
+
 ## Informatics method development and application
 (***) [The Connectivity Map: using gene-expression signatures to connect small molecules, genes, and disease.](http://science.sciencemag.org/content/313/5795/1929.long) by Justin Lamb.  
 The first paper to describe our drug discovery approach.
@@ -106,6 +109,12 @@ Network analysis of drug-target interactions.
 
 (***) [Comprehensive molecular portraits of human breast tumours](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3465532/) from TCGA.  
 A typical genomic analysis paper from TCGA
+
+(***) [Mutational landscape and significance across 12 major cancer types.](http://dx.doi.org/10.1038/nature12634), by Li Ding.  
+A phenomenol paper on pan-cancer genomic analysis
+
+(***) [Comprehensive Characterization of Molecular Differences in Cancer between Male and Female Patients](http://www.cell.com/cancer-cell/fulltext/S1535-6108(16)30111-8), by Han Liang.  
+A phenomenol paper on pan-cancer genomic analysis
 
 (***) [Genetics of rheumatoid arthritis contributes to biology and drug discovery.](https://www.nature.com/nature/journal/v506/n7488/full/nature12873.html) by Robert M. Plenge.  
 phenomenal work using genetics for drug discovery
