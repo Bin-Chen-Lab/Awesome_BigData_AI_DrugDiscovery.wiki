@@ -111,6 +111,9 @@ phenomenal work using cell line data to discover biomarkers
 Phenomenal work using public microarray data to discover biomarkers.
 
 ## Shape our future
+(***) [Single-cell RNA-seq highlights intratumoral heterogeneity in primary glioblastoma](http://science.sciencemag.org/content/344/6190/1396).  
+Application of single cell in cancer study
+
 (***) [Single-cell transcriptomics uncovers distinct molecular signatures of stem cells in chronic myeloid leukemia](https://www.nature.com/nm/journal/v23/n6/full/nm.4336.html).  
 Application of single cell analysis toward personalized cancer therapy
 
