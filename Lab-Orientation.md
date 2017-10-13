@@ -133,8 +133,11 @@ Using small molecules to control cell development.
 (***) [Correlating chemical sensitivity and basal gene expression reveals mechanism of action.](https://www.nature.com/nchembio/journal/v12/n2/full/nchembio.1986.html) from Stuart Schreiber.  
 Usage of pharmacogenomics data to understand drug mechanisms.
 
-(***) [A Next Generation Connectivity Map: L1000 Platform And The First 1,000,000 Profiles](https://www.biorxiv.org/content/early/2017/05/10/136168) from Todd R. Golub .  
+(***) [A Next Generation Connectivity Map: L1000 Platform And The First 1,000,000 Profiles](https://www.biorxiv.org/content/early/2017/05/10/136168) from Todd R. Golub.  
 LINCS, the dataset we primarily used for drug discovery.
+
+(***) [Integrative clinical genomics of metastatic cancer](http://www.nature.com/nature/journal/v548/n7667/full/nature23306.html).  
+We have lots of experience working on primary cancer, now it's time to place our interest to metastatic cancer, which the majority of patients die from.
 
 (***) [Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks](https://arxiv.org/pdf/1703.10593.pdf).  
 Using deep learning GAN to realize domain knowledge translation.
