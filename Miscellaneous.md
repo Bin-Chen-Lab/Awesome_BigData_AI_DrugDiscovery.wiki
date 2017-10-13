@@ -72,6 +72,9 @@ Development of Combat, a method to correct batch effects.
 (***) [Emergence of Scaling in Random Networks](http://science.sciencemag.org/content/286/5439/509.full) by Albert-László Barabási.  
 Discovery of scale-free networks.
 
+(***) [Pathsim: Meta path-based top-k similarity search in heterogeneous information networks](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.220.2455) by Jiawei Han.  
+A typical machine learning approach to mining heterogeneous networks.
+
 ## Informatics method development and application
 (***) [The Connectivity Map: using gene-expression signatures to connect small molecules, genes, and disease.](http://science.sciencemag.org/content/313/5795/1929.long) by Justin Lamb.  
 The first paper to describe our drug discovery approach.
@@ -86,6 +89,9 @@ The development of SEA, a method to predict drug-target interactions, and anothe
 start with data analysis and end with a few biological experiments.
 
 (***) [Cross-Species Regulatory Network Analysis Identifies a Synergistic Interaction between FOXM1 and CENPF that Drives Prostate Cancer Malignancy](http://www.cell.com/cancer-cell/fulltext/S1535-6108(14)00125-1) by Andrea Califano.  
+start with data analysis and end with a few biological experiments.
+
+(***) [Elucidating compound mechanism of action by network perturbation analysis](http://www.sciencedirect.com/science/article/pii/S0092867415006996) by Andrea Califano.  
 start with data analysis and end with a few biological experiments.
 
 (***) [Discovery of drug mode of action and drug repositioning from transcriptional responses](http://www.pnas.org/content/107/33/14621.long).  
