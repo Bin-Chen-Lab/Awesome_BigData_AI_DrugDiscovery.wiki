@@ -116,6 +116,12 @@ phenomenal work using cell line data to discover biomarkers
 (***) [A comprehensive time-course–based multicohort analysis of sepsis and sterile inflammation reveals a robust diagnostic gene set](http://stm.sciencemag.org/content/7/287/287ra71.short) by Purvesh Khatri.  
 Phenomenal work using public microarray data to discover biomarkers.
 
+(***) [Prediction of biological targets for compounds using multiple-category Bayesian models trained on chemogenomics databases](http://pubs.acs.org/doi/10.1021/ci060003g) by Jeremy Jenkins.  
+A typical machine learning paper in cheminformatics
+
+(***) [Do structurally similar molecules have similar biological activity](https://dx.doi.org/10.1021/jm020155c).  
+A typical data analysis paper in cheminformatics
+
 ## Shape our future
 (***) [Single-cell RNA-seq highlights intratumoral heterogeneity in primary glioblastoma](http://science.sciencemag.org/content/344/6190/1396).  
 Application of single cell in cancer study
