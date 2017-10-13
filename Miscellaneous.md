@@ -41,13 +41,16 @@ Fundamental to understand cancer metastasis.
 (***) [Cancer genome landscapes](http://science.sciencemag.org/content/339/6127/1546.long), by Bert Vogelstein. 
 Fundamental to understand cancer genome.
 
-(****) [Ten Years of Pathway Analysis: Current Approaches and Outstanding Challenges](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1002375), by Purvesh Khatri.  
-A very nice summary of the method development in pathway analysis.
-
 (***) [Ewing sarcoma: historical perspectives, current state-of-the-art, and opportunities for targeted therapy in the future.](https://www.ncbi.nlm.nih.gov/pubmed/18525337).  
 A typical review on one cancer therapeutic discovery
 
-(***) [Deep learning](https://www.nature.com/nature/journal/v521/n7553/full/nature14539.html) by Yann LeCun,	Yoshua Bengio & Geoffrey Hinton
+(***) [Opportunities and challenges in phenotypic drug discovery: an industry perspective](https://www.nature.com/nrd/journal/v16/n8/abs/nrd.2017.111.html).  
+Our drug discovery approach is one type of phenotypic screening.
+
+(****) [Ten Years of Pathway Analysis: Current Approaches and Outstanding Challenges](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1002375), by Purvesh Khatri.  
+A very nice summary of the method development in pathway analysis.
+
+(***) [Deep learning](https://www.nature.com/nature/journal/v521/n7553/full/nature14539.html) by Yann LeCun,	Yoshua Bengio & Geoffrey Hinton.  
 Deep learning review
 
 ## Statistical method development
