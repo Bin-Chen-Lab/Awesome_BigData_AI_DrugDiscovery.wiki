@@ -12,4 +12,4 @@ Collection of resources. To keep it relevant, concise, high-quality, here are th
 
 [[Drug Discovery | Drug Discovery]]
 
-[[Miscellaneous | Miscellaneous]]
+[[Lab Orientation | Lab Orientation]]
