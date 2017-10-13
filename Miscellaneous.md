@@ -69,6 +69,9 @@ Development of GSEA, the most popular gene set enrichment analysis method and th
 (***) [Adjusting batch effects in microarray expression data using Empirical Bayes methods](https://academic.oup.com/biostatistics/article/8/1/118/252073/Adjusting-batch-effects-in-microarray-expression).  
 Development of Combat, a method to correct batch effects.
 
+(***) [Emergence of Scaling in Random Networks](http://science.sciencemag.org/content/286/5439/509.full) by Albert-László Barabási.  
+Discovery of scale-free networks.
+
 ## Informatics method development and application
 (***) [The Connectivity Map: using gene-expression signatures to connect small molecules, genes, and disease.] (http://science.sciencemag.org/content/313/5795/1929.long) by Justin Lamb
 The first paper to describe our drug discovery approach.
