@@ -139,7 +139,7 @@ LINCS, the dataset we primarily used for drug discovery.
 (***) [Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks](https://arxiv.org/pdf/1703.10593.pdf).  
 Using deep learning GAN to realize domain knowledge translation.
 
-# Common tools and datasets for translational drug discovery
+# Outstanding tools and datasets for translational drug discovery
 
 **use liver cancer as an example, can be applied to other cancers, only list outstanding tools/datasets for liver cancer drug discovery**
 ## Diseases/Patients
