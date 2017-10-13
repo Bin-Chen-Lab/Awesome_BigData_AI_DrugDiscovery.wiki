@@ -14,6 +14,8 @@ Ensure you have run the code before doing any NGS project.
 (***) [ChemmineR: Cheminformatics Toolkit for R](http://www.bioconductor.org/packages/devel/bioc/vignettes/ChemmineR/inst/doc/ChemmineR.html).  
 Suggest to run the code before doing any cheminformatics project.
 
+(**) [Step by Step to practice deep learning](http://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html).  
+PyTorch tutorial to deep learning.
 
 # Foundation papers
 **These papers I read at least 10 times, including supplementary materials! All of them are three stars!**
