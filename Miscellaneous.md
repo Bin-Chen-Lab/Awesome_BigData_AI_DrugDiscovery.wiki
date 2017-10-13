@@ -162,7 +162,7 @@ LINCS, the dataset we primarily used for drug discovery.
 Using deep learning GAN to realize domain knowledge translation
 
 # Common tools and datasets for translational drug discovery
-<img src="http://binchenlab.org/fig/big_data_workflow.jpg" width="48">
+<img src="http://binchenlab.org/fig/big_data_workflow.jpg" width="200">
 
 
 
