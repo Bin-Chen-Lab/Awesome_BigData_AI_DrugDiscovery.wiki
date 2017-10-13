@@ -1,4 +1,4 @@
-# Introduction to Bioinformatics/cheminformatics
+# Introduction to Bioinformatics/Cheminformatics
 (***) [R & Bioconductor Manual](http://manuals.bioinformatics.ucr.edu/home/R_BioCondManual/).  
 Ensure you have run the code before doing any bioinformatics project.
 
@@ -8,36 +8,6 @@ Ensure you have run the code before doing any NGS project.
 (***) [ChemmineR: Cheminformatics Toolkit for R](http://www.bioconductor.org/packages/devel/bioc/vignettes/ChemmineR/inst/doc/ChemmineR.html).  
 Suggest to run the code before doing any cheminformatics project.
 
-# NGS analysis
-(***) [RNASEQ blog](http://www.rna-seqblog.com/).  
-A great collection of RNA-SEQ analysis methods/applications.
-
-(*) [RPKM, FPKM and TPM, clearly explained](http://www.rna-seqblog.com/rpkm-fpkm-and-tpm-clearly-explained/)
-
-(*) [RNA-seq workflow: gene-level exploratory analysis and differential expression](http://www.bioconductor.org/help/workflows/rnaseqGene/)
-
-# Python packages
-(***) [anaconda](https://anaconda.org/)
-Suggest to use anaconda to manage python packages
-
-(***) [scikit: a popular python machine learning packages](http://scikit-learn.org/stable/).  
-
-(**) [rdkit](http://www.rdkit.org/docs/index.html).  
-free python library for processing chemical structures
-
-# R/Bioconductor packages
-(**) [ggplot cheatsheet](http://zevross.com/blog/2014/08/04/beautiful-plotting-in-r-a-ggplot2-cheatsheet-3/). A must read to visualize data using R.  
-
-(**) [ChemmineR: Cheminformatics Toolkit for R](http://www.bioconductor.org/packages/devel/bioc/vignettes/ChemmineR/inst/doc/ChemmineR.html)
-
-(*) [Easy Way to Mix Multiple Graphs on The Same Page](http://www.sthda.com/english/articles/24-ggpubr-publication-ready-plots/81-ggplot2-easy-way-to-mix-multiple-graphs-on-the-same-page/).  
-
-# Online tools
-(***) [Enrichr](http://amp.pharm.mssm.edu/Enrichr/).  
-Very useful and powerful tool for gene set enrichment analysis.
-
-(**) [ChemMine](http://chemmine.ucr.edu/).  
-very useful for chemical structure enrichment analysis
 
 # Foundation papers
 **These papers I read at least 10 times, including supplementary materials! All of them are three stars!**
@@ -163,6 +133,71 @@ Using deep learning GAN to realize domain knowledge translation
 
 # Common tools and datasets for translational drug discovery
 <img src="http://binchenlab.org/fig/big_data_workflow.jpg" width="200">
+
+**use liver cancer as an example, can be applied to other cancers***
+## Diseases/Patients
+(***) [ClinicalTrials.gov](https://clinicaltrials.gov).  
+Search drugs using in liver cancer clinical trials
+
+(**) [Cancer Today (Globocan): Data visualization tools that present current national estimates of cancer incidence, mortality, and prevalence](http://gco.iarc.fr/today/home)
+Search liver cancer incidence
+
+(*) [UK Biobank](http://www.ukbiobank.ac.uk/). [UK Biobank Engine](https://biobankengine.stanford.edu/)
+Search public clinical/molecular data for liver cancer and search genetic variants for liver cancer via Stanford Biobank Engine.
+
+(**) [COSMIC](http://cancer.sanger.ac.uk/cosmic). 
+Search somatic mutation for liver cancer.
+
+## Target/Drug Discovery
+(***) [cBioPortal](http://www.cbioportal.org/). 
+Search molecular alterations for liver cancer from public datasets including TCGA.
+
+(***) [GTEx](http://www.gtexportal.org).  
+Search gene expression in normal liver tissues
+
+(***) [The Human Protein Atlas](https://www.proteinatlas.org/). 
+Search protein expression and pathology for liver cancer
+
+(***) [Cancer Cell Line Encyclopedia](https://portals.broadinstitute.org/ccle).  
+Search gene expression in liver cancer cell lines.
+
+(*) [Project Achilles](https://portals.broadinstitute.org/achilles).  
+Search essential genes in liver cancer cells.
+
+## In vitro/in vivo models
+
+
+
+# NGS analysis
+(***) [RNASEQ blog](http://www.rna-seqblog.com/).  
+A great collection of RNA-SEQ analysis methods/applications.
+
+(*) [RPKM, FPKM and TPM, clearly explained](http://www.rna-seqblog.com/rpkm-fpkm-and-tpm-clearly-explained/)
+
+(*) [RNA-seq workflow: gene-level exploratory analysis and differential expression](http://www.bioconductor.org/help/workflows/rnaseqGene/)
+
+# Python packages
+(***) [anaconda](https://anaconda.org/)
+Suggest to use anaconda to manage python packages
+
+(***) [scikit: a popular python machine learning packages](http://scikit-learn.org/stable/).  
+
+(**) [rdkit](http://www.rdkit.org/docs/index.html).  
+free python library for processing chemical structures
+
+# R/Bioconductor packages
+(**) [ggplot cheatsheet](http://zevross.com/blog/2014/08/04/beautiful-plotting-in-r-a-ggplot2-cheatsheet-3/). A must read to visualize data using R.  
+
+(**) [ChemmineR: Cheminformatics Toolkit for R](http://www.bioconductor.org/packages/devel/bioc/vignettes/ChemmineR/inst/doc/ChemmineR.html)
+
+(*) [Easy Way to Mix Multiple Graphs on The Same Page](http://www.sthda.com/english/articles/24-ggpubr-publication-ready-plots/81-ggplot2-easy-way-to-mix-multiple-graphs-on-the-same-page/).  
+
+# Online tools
+(***) [Enrichr](http://amp.pharm.mssm.edu/Enrichr/).  
+Very useful and powerful tool for gene set enrichment analysis.
+
+(**) [ChemMine](http://chemmine.ucr.edu/).  
+very useful for chemical structure enrichment analysis
 
 
 
