@@ -133,28 +133,28 @@ Using deep learning GAN to realize domain knowledge translation
 
 # Common tools and datasets for translational drug discovery
 
-**use liver cancer as an example, can be applied to other cancers. only list outstanding tools/datasets for liver cancer drug discovery***
+**use liver cancer as an example, can be applied to other cancers, only list outstanding tools/datasets for liver cancer drug discovery**
 ## Diseases/Patients
 (***) [ClinicalTrials.gov](https://clinicaltrials.gov).  
 Search drugs using in liver cancer clinical trials
 
-(**) [Cancer Today (Globocan): Data visualization tools that present current national estimates of cancer incidence, mortality, and prevalence](http://gco.iarc.fr/today/home)
+(**) [Cancer Today (Globocan): Data visualization tools that present current national estimates of cancer incidence, mortality, and prevalence](http://gco.iarc.fr/today/home).  
 Search liver cancer incidence
 
-(*) [UK Biobank](http://www.ukbiobank.ac.uk/). [UK Biobank Engine](https://biobankengine.stanford.edu/)
+(*) [UK Biobank](http://www.ukbiobank.ac.uk/). [UK Biobank Engine](https://biobankengine.stanford.edu/).  
 Search public clinical/molecular data for liver cancer and search genetic variants for liver cancer via Stanford Biobank Engine.
 
-(**) [COSMIC](http://cancer.sanger.ac.uk/cosmic). 
+(**) [COSMIC](http://cancer.sanger.ac.uk/cosmic).  
 Search somatic mutation for liver cancer.
 
 ## TargetDiscovery
-(***) [cBioPortal](http://www.cbioportal.org/). 
+(***) [cBioPortal](http://www.cbioportal.org/).  
 Search molecular alterations for liver cancer from public datasets including TCGA.
 
 (***) [GTEx](http://www.gtexportal.org).  
 Search gene expression in normal liver tissues
 
-(***) [The Human Protein Atlas](https://www.proteinatlas.org/). 
+(***) [The Human Protein Atlas](https://www.proteinatlas.org/).  
 Search protein expression and pathology for liver cancer
 
 (***) [Cancer Cell Line Encyclopedia](https://portals.broadinstitute.org/ccle).  
@@ -163,8 +163,8 @@ Search gene expression in liver cancer cell lines.
 (*) [Project Achilles](https://portals.broadinstitute.org/achilles).  
 Search essential genes in liver cancer cells.
 
-(***) [GEO](https://www.ncbi.nlm.nih.gov/geo/)
-Search functional genomics data for liver cancer, require additional computional analysis to create a liver cancer signature.
+(***) [GEO](https://www.ncbi.nlm.nih.gov/geo/).  
+Search functional genomics data for liver cancer, requiring additional computional analysis to create a liver cancer signature.
 
 (***) [Enrichr](http://amp.pharm.mssm.edu/Enrichr/).  
 Search enriched TS/pathways/biological processes/cell types given a list of genes
