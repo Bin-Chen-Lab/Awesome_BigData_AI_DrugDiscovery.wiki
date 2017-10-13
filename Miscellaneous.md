@@ -132,9 +132,8 @@ LINCS, the dataset we primarily used for drug discovery.
 Using deep learning GAN to realize domain knowledge translation
 
 # Common tools and datasets for translational drug discovery
-<img src="http://binchenlab.org/fig/big_data_workflow.jpg" width="200">
 
-**use liver cancer as an example, can be applied to other cancers***
+**use liver cancer as an example, can be applied to other cancers. only list outstanding tools/datasets for liver cancer drug discovery***
 ## Diseases/Patients
 (***) [ClinicalTrials.gov](https://clinicaltrials.gov).  
 Search drugs using in liver cancer clinical trials
@@ -148,7 +147,7 @@ Search public clinical/molecular data for liver cancer and search genetic varian
 (**) [COSMIC](http://cancer.sanger.ac.uk/cosmic). 
 Search somatic mutation for liver cancer.
 
-## Target/Drug Discovery
+## TargetDiscovery
 (***) [cBioPortal](http://www.cbioportal.org/). 
 Search molecular alterations for liver cancer from public datasets including TCGA.
 
@@ -164,9 +163,30 @@ Search gene expression in liver cancer cell lines.
 (*) [Project Achilles](https://portals.broadinstitute.org/achilles).  
 Search essential genes in liver cancer cells.
 
-## In vitro/in vivo models
+(***) [GEO](https://www.ncbi.nlm.nih.gov/geo/)
+Search functional genomics data for liver cancer, require additional computional analysis to create a liver cancer signature.
 
+(***) [Enrichr](http://amp.pharm.mssm.edu/Enrichr/).  
+Search enriched TS/pathways/biological processes/cell types given a list of genes
 
+(***) [STRING DB](https://string-db.org/).  
+Visualize protein-protein interactions.
+
+## Drug Discovery
+(***) [PubChem](https://pubchem.ncbi.nlm.nih.gov/).  
+Everything needed to know for each compound/drug
+
+(**) [DrugBank](https://www.drugbank.ca/).  
+Search drug-target-indication 
+
+(**) [SEA](http://sea.bkslab.org/).  
+Predict targets of a given compound.
+
+(***) [LINCS](https://clue.io/).  
+Predict drugs given a liver cancer signature.
+
+(**) [ChemMine](http://chemmine.ucr.edu/).  
+very useful for chemical structure enrichment analysis
 
 # NGS analysis
 (***) [RNASEQ blog](http://www.rna-seqblog.com/).  
@@ -192,12 +212,7 @@ free python library for processing chemical structures
 
 (*) [Easy Way to Mix Multiple Graphs on The Same Page](http://www.sthda.com/english/articles/24-ggpubr-publication-ready-plots/81-ggplot2-easy-way-to-mix-multiple-graphs-on-the-same-page/).  
 
-# Online tools
-(***) [Enrichr](http://amp.pharm.mssm.edu/Enrichr/).  
-Very useful and powerful tool for gene set enrichment analysis.
 
-(**) [ChemMine](http://chemmine.ucr.edu/).  
-very useful for chemical structure enrichment analysis
 
 
 
