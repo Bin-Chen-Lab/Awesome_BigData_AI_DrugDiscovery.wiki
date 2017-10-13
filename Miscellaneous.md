@@ -42,7 +42,7 @@ Fundamental to understand cancer metastasis.
 Fundamental to understand cancer genome.
 
 (***) [Ewing sarcoma: historical perspectives, current state-of-the-art, and opportunities for targeted therapy in the future.](https://www.ncbi.nlm.nih.gov/pubmed/18525337).  
-A typical review on one cancer therapeutic discovery
+A typical review on therapeutic discovery of one cancer
 
 (***) [Opportunities and challenges in phenotypic drug discovery: an industry perspective](https://www.nature.com/nrd/journal/v16/n8/abs/nrd.2017.111.html).  
 Our drug discovery approach is one type of phenotypic screening.
