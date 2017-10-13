@@ -138,6 +138,9 @@ Application of single cell in cancer study
 (***) [Single-cell transcriptomics uncovers distinct molecular signatures of stem cells in chronic myeloid leukemia](https://www.nature.com/nm/journal/v23/n6/full/nm.4336.html).  
 Application of single cell analysis toward personalized cancer therapy
 
+(***) [Brown Adipogenic Reprogramming Induced by a Small Molecule](http://www.sciencedirect.com/science/article/pii/S2211124716317697) by Sheng Ding.  
+Using small molecules to control cell development
+
 (***) [Correlating chemical sensitivity and basal gene expression reveals mechanism of action.](https://www.nature.com/nchembio/journal/v12/n2/full/nchembio.1986.html) from Stuart Schreiber.  
 Usage of pharmacogenomics data to understand drug mechanisms
 
