@@ -1,4 +1,7 @@
 # Introduction to Bioinformatics/Cheminformatics
+(***) [An Introduction to Statistical Learning](http://www-bcf.usc.edu/~gareth/ISL/) by Robert Tibshirani.  
+If you have a little statistical background, read this book first.
+
 (***) [R & Bioconductor Manual](http://manuals.bioinformatics.ucr.edu/home/R_BioCondManual/).  
 Ensure you have run the code before doing any bioinformatics project.
 
