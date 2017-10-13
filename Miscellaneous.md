@@ -161,7 +161,8 @@ LINCS, the dataset we primarily used for drug discovery.
 (***) [Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks](https://arxiv.org/pdf/1703.10593.pdf).  
 Using deep learning GAN to realize domain knowledge translation
 
-
+# Common tools and datasets for translational drug discovery
+![](http://binchenlab.org/fig/big_data_workflow.jpg)
 
 
 
