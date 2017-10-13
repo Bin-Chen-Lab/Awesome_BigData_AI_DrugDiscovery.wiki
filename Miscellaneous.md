@@ -23,7 +23,7 @@ Fundamental to understand cancer metastasis.
 Fundamental to understand cancer genome.
 
 (***) [Ewing sarcoma: historical perspectives, current state-of-the-art, and opportunities for targeted therapy in the future.](https://www.ncbi.nlm.nih.gov/pubmed/18525337).  
-A typical review on therapeutic discovery of one cancer
+A typical review on therapeutic discovery of one cancer.
 
 (***) [Opportunities and challenges in phenotypic drug discovery: an industry perspective](https://www.nature.com/nrd/journal/v16/n8/abs/nrd.2017.111.html).  
 Our drug discovery approach is one type of phenotypic screening.
@@ -32,7 +32,7 @@ Our drug discovery approach is one type of phenotypic screening.
 A very nice summary of the method development in pathway analysis.
 
 (***) [Deep learning](https://www.nature.com/nature/journal/v521/n7553/full/nature14539.html) by Yann LeCun,	Yoshua Bengio & Geoffrey Hinton.  
-Deep learning review
+Deep learning review.
 
 ## Statistical method development
 (***) [Significance analysis of microarrays applied to the ionizing radiation response](http://www.pnas.org/content/98/9/5116.full), by Robert Tibshirani.  
@@ -64,7 +64,7 @@ Development of MuSic, a popuplar method to identify mutations.
 The first paper to describe our drug discovery approach.
 
 (***) [Discovery and Preclinical Validation of Drug Indications Using Compendia of Public Gene Expression Data](http://stm.sciencemag.org/content/3/96/96ra77) from Atul's lab.  
-The basic of our drug discovery work, and a great demonstration of writing a computational paper (from method development to experimental validation)
+The basic of our drug discovery work, and a great demonstration of writing a computational paper (from method development to experimental validation).
 
 (***) [Relating protein pharmacology by ligand chemistry](http://www.nature.com/nbt/journal/v25/n2/full/nbt1284.html) by Michael J Keiser and Brian K Shoichet.  
 The development of SEA, a method to predict drug-target interactions, and another great demonstration of writing a computational paper.
@@ -82,64 +82,64 @@ start with data analysis and end with a few biological experiments.
 start with data analysis and end with a few biological experiments.
 
 (***) [Imagenet classification with deep convolutional neural networks](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf).  
-Development of convolutional neural networks (CNN), the popular deep learning method
+Development of convolutional neural networks (CNN), the popular deep learning method.
 
 ## Computational analysis 
 (***) [Drug-target network](https://www.nature.com/nbt/journal/v25/n10/full/nbt1338.html) by Barabási.  
 Network analysis of drug-target interactions.
 
 (***) [Comprehensive molecular portraits of human breast tumours](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3465532/) from TCGA.  
-A typical genomic analysis paper from TCGA
+A typical genomic analysis paper from TCGA.
 
 (***) [Mutational landscape and significance across 12 major cancer types.](http://dx.doi.org/10.1038/nature12634), by Li Ding.  
-A phenomenol paper on pan-cancer genomic analysis
+A phenomenol paper on pan-cancer genomic analysis.
 
 (***) [Comprehensive Characterization of Molecular Differences in Cancer between Male and Female Patients](http://www.cell.com/cancer-cell/fulltext/S1535-6108(16)30111-8), by Han Liang.  
-A phenomenol paper on pan-cancer genomic analysis
+A phenomenal paper on pan-cancer genomic analysis.
 
 (***) [Genetics of rheumatoid arthritis contributes to biology and drug discovery.](https://www.nature.com/nature/journal/v506/n7488/full/nature12873.html) by Robert M. Plenge.  
-phenomenal work using genetics for drug discovery
+phenomenal work using genetics for drug discovery.
 
 (***) [The Cancer Cell Line Encyclopedia enables predictive modelling of anticancer drug sensitivity](https://www.nature.com/nature/journal/v483/n7391/full/nature11003.html).  
-phenomenal work using cell line data to discover biomarkers
+phenomenal work using cell line data to discover biomarkers.
 
 (***) [A comprehensive time-course–based multicohort analysis of sepsis and sterile inflammation reveals a robust diagnostic gene set](http://stm.sciencemag.org/content/7/287/287ra71.short) by Purvesh Khatri.  
 Phenomenal work using public microarray data to discover biomarkers.
 
 (***) [Prediction of biological targets for compounds using multiple-category Bayesian models trained on chemogenomics databases](http://pubs.acs.org/doi/10.1021/ci060003g) by Jeremy Jenkins.  
-A typical machine learning paper in cheminformatics
+A typical machine learning paper in cheminformatics.
 
 (***) [Do structurally similar molecules have similar biological activity](https://dx.doi.org/10.1021/jm020155c).  
-A typical data analysis paper in cheminformatics
+A typical data analysis paper in cheminformatics.
 
 ## Shape our future
 (***) [Single-cell RNA-seq highlights intratumoral heterogeneity in primary glioblastoma](http://science.sciencemag.org/content/344/6190/1396).  
-Application of single cell in cancer study
+Application of single cell in cancer study.
 
 (***) [Single-cell transcriptomics uncovers distinct molecular signatures of stem cells in chronic myeloid leukemia](https://www.nature.com/nm/journal/v23/n6/full/nm.4336.html).  
-Application of single cell analysis toward personalized cancer therapy
+Application of single cell analysis toward personalized cancer therapy.
 
 (***) [Brown Adipogenic Reprogramming Induced by a Small Molecule](http://www.sciencedirect.com/science/article/pii/S2211124716317697) by Sheng Ding.  
-Using small molecules to control cell development
+Using small molecules to control cell development.
 
 (***) [Correlating chemical sensitivity and basal gene expression reveals mechanism of action.](https://www.nature.com/nchembio/journal/v12/n2/full/nchembio.1986.html) from Stuart Schreiber.  
-Usage of pharmacogenomics data to understand drug mechanisms
+Usage of pharmacogenomics data to understand drug mechanisms.
 
 (***) [A Next Generation Connectivity Map: L1000 Platform And The First 1,000,000 Profiles](https://www.biorxiv.org/content/early/2017/05/10/136168) from Todd R. Golub .  
 LINCS, the dataset we primarily used for drug discovery.
 
 (***) [Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks](https://arxiv.org/pdf/1703.10593.pdf).  
-Using deep learning GAN to realize domain knowledge translation
+Using deep learning GAN to realize domain knowledge translation.
 
 # Common tools and datasets for translational drug discovery
 
 **use liver cancer as an example, can be applied to other cancers, only list outstanding tools/datasets for liver cancer drug discovery**
 ## Diseases/Patients
 (***) [ClinicalTrials.gov](https://clinicaltrials.gov).  
-Search drugs using in liver cancer clinical trials
+Search drugs using in liver cancer clinical trials.
 
 (**) [Cancer Today (Globocan): Data visualization tools that present current national estimates of cancer incidence, mortality, and prevalence](http://gco.iarc.fr/today/home).  
-Search liver cancer incidence
+Search liver cancer incidence.
 
 (*) [UK Biobank](http://www.ukbiobank.ac.uk/). [UK Biobank Engine](https://biobankengine.stanford.edu/).  
 Search public clinical/molecular data for liver cancer and search genetic variants for liver cancer via Stanford Biobank Engine.
@@ -147,15 +147,15 @@ Search public clinical/molecular data for liver cancer and search genetic varian
 (**) [COSMIC](http://cancer.sanger.ac.uk/cosmic).  
 Search somatic mutation for liver cancer.
 
-## TargetDiscovery
+## Target Discovery
 (***) [cBioPortal](http://www.cbioportal.org/).  
 Search molecular alterations for liver cancer from public datasets including TCGA.
 
 (***) [GTEx](http://www.gtexportal.org).  
-Search gene expression in normal liver tissues
+Search gene expression in normal liver tissues.
 
 (***) [The Human Protein Atlas](https://www.proteinatlas.org/).  
-Search protein expression and pathology for liver cancer
+Search protein expression and pathology for liver cancer.
 
 (***) [Cancer Cell Line Encyclopedia](https://portals.broadinstitute.org/ccle).  
 Search gene expression in liver cancer cell lines.
@@ -167,17 +167,17 @@ Search essential genes in liver cancer cells.
 Search functional genomics data for liver cancer, requiring additional computional analysis to create a liver cancer signature.
 
 (***) [Enrichr](http://amp.pharm.mssm.edu/Enrichr/).  
-Search enriched TS/pathways/biological processes/cell types given a list of genes
+Search enriched TS/pathways/biological processes/cell types given a list of genes.
 
 (***) [STRING DB](https://string-db.org/).  
 Visualize protein-protein interactions.
 
 ## Drug Discovery
 (***) [PubChem](https://pubchem.ncbi.nlm.nih.gov/).  
-Everything needed to know for each compound/drug
+Everything needed to know for each compound/drug.
 
 (**) [DrugBank](https://www.drugbank.ca/).  
-Search drug-target-indication 
+Search drug-target-indication.
 
 (**) [SEA](http://sea.bkslab.org/).  
 Predict targets of a given compound.
@@ -186,7 +186,7 @@ Predict targets of a given compound.
 Predict drugs given a liver cancer signature.
 
 (**) [ChemMine](http://chemmine.ucr.edu/).  
-very useful for chemical structure enrichment analysis
+very useful for chemical structure enrichment analysis.
 
 # NGS analysis
 (***) [RNASEQ blog](http://www.rna-seqblog.com/).  
@@ -198,7 +198,7 @@ A great collection of RNA-SEQ analysis methods/applications.
 
 # Python packages
 (***) [anaconda](https://anaconda.org/)
-Suggest to use anaconda to manage python packages
+Suggest to use anaconda to manage python packages.
 
 (***) [scikit: a popular python machine learning packages](http://scikit-learn.org/stable/).  
 
