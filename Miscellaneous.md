@@ -203,15 +203,29 @@ Suggest to use anaconda to manage python packages.
 (***) [scikit: a popular python machine learning packages](http://scikit-learn.org/stable/).  
 
 (**) [rdkit](http://www.rdkit.org/docs/index.html).  
-free python library for processing chemical structures
+free python library for processing chemical structures.
+
+(***) [PyTorch](http://pytorch.org/).  
+Deep learning framework.
 
 # R/Bioconductor packages
 (**) [ggplot cheatsheet](http://zevross.com/blog/2014/08/04/beautiful-plotting-in-r-a-ggplot2-cheatsheet-3/). A must read to visualize data using R.  
 
 (**) [ChemmineR: Cheminformatics Toolkit for R](http://www.bioconductor.org/packages/devel/bioc/vignettes/ChemmineR/inst/doc/ChemmineR.html)
 
-(*) [Easy Way to Mix Multiple Graphs on The Same Page](http://www.sthda.com/english/articles/24-ggpubr-publication-ready-plots/81-ggplot2-easy-way-to-mix-multiple-graphs-on-the-same-page/).  
+(**) [biomaRt](http://bioconductor.org/packages/release/bioc/html/biomaRt.html).  
+ID conversion.
 
+(***) [GEOquery](http://bioconductor.org/packages/release/bioc/html/GEOquery.html).  
+Search and download data from GEO.
+
+(**) [cgdsr](https://cran.r-project.org/web/packages/cgdsr/index.html). 
+API to access cBioportal data.
+
+(**) [pheatmap](https://cran.r-project.org/web/packages/pheatmap/index.html).  
+Visualize heatmap.
+
+(*) [Easy Way to Mix Multiple Graphs on The Same Page](http://www.sthda.com/english/articles/24-ggpubr-publication-ready-plots/81-ggplot2-easy-way-to-mix-multiple-graphs-on-the-same-page/).  
 
 
 
