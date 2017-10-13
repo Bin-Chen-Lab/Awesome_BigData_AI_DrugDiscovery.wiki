@@ -1,3 +1,7 @@
+# Introduction to Bioinformatics/cheminformatics
+(***) [R & Bioconductor Manual](http://manuals.bioinformatics.ucr.edu/home/R_BioCondManual/).  
+Ensure you have run the code before doing any bioinformatics project
+
 # NGS analysis
 
 (***) [RNASEQ blog](http://www.rna-seqblog.com/).  
