@@ -1,9 +1,14 @@
 # Introduction to Bioinformatics/cheminformatics
 (***) [R & Bioconductor Manual](http://manuals.bioinformatics.ucr.edu/home/R_BioCondManual/).  
-Ensure you have run the code before doing any bioinformatics project
+Ensure you have run the code before doing any bioinformatics project.
+
+(***) [HT Sequence Analysis with R and Bioconductor](http://manuals.bioinformatics.ucr.edu/home/ht-seq).  
+Ensure you have run the code before doing any NGS project.
+
+(***) [ChemmineR: Cheminformatics Toolkit for R](http://www.bioconductor.org/packages/devel/bioc/vignettes/ChemmineR/inst/doc/ChemmineR.html).  
+Suggest to run the code before doing any cheminformatics project.
 
 # NGS analysis
-
 (***) [RNASEQ blog](http://www.rna-seqblog.com/).  
 A great collection of RNA-SEQ analysis methods/applications.
 
@@ -12,18 +17,20 @@ A great collection of RNA-SEQ analysis methods/applications.
 (*) [RNA-seq workflow: gene-level exploratory analysis and differential expression](http://www.bioconductor.org/help/workflows/rnaseqGene/)
 
 # Python packages
+(***) [anaconda](https://anaconda.org/)
+Suggest to use anaconda to manage python packages
+
 (***) [scikit: a popular python machine learning packages](http://scikit-learn.org/stable/).  
 
 (**) [rdkit](http://www.rdkit.org/docs/index.html).  
 free python library for processing chemical structures
 
-
 # R/Bioconductor packages
-(*) [Easy Way to Mix Multiple Graphs on The Same Page](http://www.sthda.com/english/articles/24-ggpubr-publication-ready-plots/81-ggplot2-easy-way-to-mix-multiple-graphs-on-the-same-page/).  
-
 (**) [ggplot cheatsheet](http://zevross.com/blog/2014/08/04/beautiful-plotting-in-r-a-ggplot2-cheatsheet-3/). A must read to visualize data using R.  
 
 (**) [ChemmineR: Cheminformatics Toolkit for R](http://www.bioconductor.org/packages/devel/bioc/vignettes/ChemmineR/inst/doc/ChemmineR.html)
+
+(*) [Easy Way to Mix Multiple Graphs on The Same Page](http://www.sthda.com/english/articles/24-ggpubr-publication-ready-plots/81-ggplot2-easy-way-to-mix-multiple-graphs-on-the-same-page/).  
 
 # Online tools
 (***) [Enrichr](http://amp.pharm.mssm.edu/Enrichr/).  
