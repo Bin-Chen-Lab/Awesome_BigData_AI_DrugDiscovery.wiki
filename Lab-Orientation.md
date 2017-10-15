@@ -28,10 +28,10 @@ Fundamental to understand cancer.
 Fundamental to understand cancer metastasis.
 
 (***) [Cancer genome landscapes](http://science.sciencemag.org/content/339/6127/1546.long), by Bert Vogelstein.   
-Fundamental to understand cancer genome.
+Fundamental to understand cancer genomics.
 
 (***) [Ewing sarcoma: historical perspectives, current state-of-the-art, and opportunities for targeted therapy in the future.](https://www.ncbi.nlm.nih.gov/pubmed/18525337).  
-A typical review on therapeutic discovery of one cancer.
+A typical review on the therapeutic discovery of one cancer.
 
 (***) [Opportunities and challenges in phenotypic drug discovery: an industry perspective](https://www.nature.com/nrd/journal/v16/n8/abs/nrd.2017.111.html).  
 Our drug discovery approach is one type of phenotypic screening.
@@ -53,7 +53,7 @@ Development of LIMMA, another popular method to perform differential expression 
 Development of DEseq, a popular method to perform differential expression analysis using RNA-SEQ data.  
 
 (***) [Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles](http://www.pnas.org/content/102/43/15545.long), by Jill P. Mesirov.  
-Development of GSEA, the most popular gene set enrichment analysis method and the fundamental to develop our drug discovery method.
+Development of GSEA, the most popular gene set enrichment analysis method and the fundamental to understand our drug discovery method.
 
 (***) [Adjusting batch effects in microarray expression data using Empirical Bayes methods](https://academic.oup.com/biostatistics/article/8/1/118/252073/Adjusting-batch-effects-in-microarray-expression).  
 Development of Combat, a method to correct batch effects.
@@ -65,7 +65,7 @@ Discovery of scale-free networks.
 A typical machine learning approach to mining heterogeneous networks.
 
 (***) [MuSiC: Identifying mutational significance in cancer genomes](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3409272/), by Li Ding.  
-Development of MuSic, a popuplar method to identify mutations.
+Development of MuSic, a popular method to identify mutations.
 
 ## Informatics method development and application
 (***) [The Connectivity Map: using gene-expression signatures to connect small molecules, genes, and disease.](http://science.sciencemag.org/content/313/5795/1929.long) by Justin Lamb.  
@@ -100,13 +100,13 @@ Network analysis of drug-target interactions.
 A typical genomic analysis paper from TCGA.
 
 (***) [Mutational landscape and significance across 12 major cancer types.](http://dx.doi.org/10.1038/nature12634), by Li Ding.  
-A phenomenol paper on pan-cancer genomic analysis.
+A phenomenal paper on pan-cancer genomic analysis.
 
 (***) [Comprehensive Characterization of Molecular Differences in Cancer between Male and Female Patients](http://www.cell.com/cancer-cell/fulltext/S1535-6108(16)30111-8), by Han Liang.  
 A phenomenal paper on pan-cancer genomic analysis.
 
 (***) [Genetics of rheumatoid arthritis contributes to biology and drug discovery.](https://www.nature.com/nature/journal/v506/n7488/full/nature12873.html) by Robert M. Plenge.  
-phenomenal work using genetics for drug discovery.
+great work using genetics for drug discovery.
 
 (***) [The Cancer Cell Line Encyclopedia enables predictive modelling of anticancer drug sensitivity](https://www.nature.com/nature/journal/v483/n7391/full/nature11003.html).  
 phenomenal work using cell line data to discover biomarkers.
@@ -147,7 +147,7 @@ Using deep learning GAN to realize domain knowledge translation.
 **use liver cancer as an example, can be applied to other cancers, only list outstanding tools/datasets for liver cancer drug discovery**
 ## Diseases/Patients
 (***) [ClinicalTrials.gov](https://clinicaltrials.gov).  
-Search drugs using in liver cancer clinical trials.
+Search drugs used in liver cancer clinical trials.
 
 (**) [Cancer Today (Globocan): Data visualization tools that present current national estimates of cancer incidence, mortality, and prevalence](http://gco.iarc.fr/today/home).  
 Search liver cancer incidence.
@@ -175,7 +175,7 @@ Search gene expression in liver cancer cell lines.
 Search essential genes in liver cancer cells.
 
 (***) [GEO](https://www.ncbi.nlm.nih.gov/geo/).  
-Search functional genomics data for liver cancer, requiring additional computional analysis to create a liver cancer signature.
+Search functional genomics data for liver cancer, requiring additional computational analysis to create a liver cancer signature.
 
 (***) [Enrichr](http://amp.pharm.mssm.edu/Enrichr/).  
 Search enriched TS/pathways/biological processes/cell types given a list of genes.
@@ -185,7 +185,7 @@ Visualize protein-protein interactions.
 
 ## Drug Discovery
 (***) [PubChem](https://pubchem.ncbi.nlm.nih.gov/).  
-Everything needed to know for each compound/drug.
+Everything needed to know about a compound/drug.
 
 (**) [DrugBank](https://www.drugbank.ca/).  
 Search drug-target-indication.
@@ -209,12 +209,12 @@ A great collection of RNA-SEQ analysis methods/applications.
 
 # Python packages
 (***) [anaconda](https://anaconda.org/)
-Suggest to use anaconda to manage python packages.
+Suggest using anaconda to manage python packages.
 
 (***) [scikit: a popular python machine learning packages](http://scikit-learn.org/stable/).  
 
 (**) [rdkit](http://www.rdkit.org/docs/index.html).  
-free python library for processing chemical structures.
+free python library to process chemical structures.
 
 (***) [PyTorch](http://pytorch.org/).  
 Deep learning framework.
@@ -225,7 +225,7 @@ Deep learning framework.
 (**) [ChemmineR: Cheminformatics Toolkit for R](http://www.bioconductor.org/packages/devel/bioc/vignettes/ChemmineR/inst/doc/ChemmineR.html)
 
 (**) [biomaRt](http://bioconductor.org/packages/release/bioc/html/biomaRt.html).  
-ID conversion.
+A great package to map IDs.
 
 (***) [GEOquery](http://bioconductor.org/packages/release/bioc/html/GEOquery.html).  
 Search and download data from GEO.
