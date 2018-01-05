@@ -17,6 +17,9 @@ Suggest to run the code before doing any cheminformatics project.
 (**) [Step by Step to practice deep learning](http://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html).  
 PyTorch tutorial to deep learning.
 
+(**) [HarvardX Biomedical Data Science Open Online Training](http://rafalab.github.io/pages/harvardx.html).  
+Detailed tutorial on data science from rafalab.
+
 # Foundation papers
 **These papers I read at least 10 times, including supplementary materials! All of them are three stars!**
 
