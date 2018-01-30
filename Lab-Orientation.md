@@ -20,7 +20,7 @@ PyTorch tutorial to deep learning.
 (***) [HarvardX Biomedical Data Science Open Online Training](http://rafalab.github.io/pages/harvardx.html).  
 comprehensive tutorial on data science with code from rafalab.
 
-# Foundation papers
+# Fundamental papers
 **These papers I read at least 10 times, including supplementary materials! All of them are three stars!**
 
 ## Field review
